@@ -1,16 +1,18 @@
-## Hi there 👋
+# Amanda Potts
 
-<!--
-**ajpotts/ajpotts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on large-scale data and analytics systems, focusing on performance, correctness, and maintainable Python infrastructure.
 
-Here are some ideas to get you started:
+## Open-source contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Arkouda**  
+  Core development on the Python client and pandas interoperability layer, including ExtensionArray implementations, join and groupby semantics, dtype handling, and test coverage.
+
+- **spack-packages**  
+  Contributions to package definitions and dependency fixes supporting HPC and analytics workflows.
+
+## Technical interests
+
+- Distributed data systems and array backends  
+- Pandas / NumPy interoperability and API design  
+- Performance-sensitive Python and systems-level debugging  
+- Analytics and ML infrastructure (platform and tooling)
